@@ -2,8 +2,8 @@
   "apps": [
     {
       "id": "com.beerus.localfilter",
-      "url": "https://github.com/adamalfrouh/beerus-local-filter",
-      "author": "adamalfrouh",
+      "url": "https://github.com/GITHUB_USERNAME/beerus-local-filter",
+      "author": "Beerus",
       "name": "Beerus Local Filter",
       "installedVersion": "5.0",
       "latestVersion": "5.0",
