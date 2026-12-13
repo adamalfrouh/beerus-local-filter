@@ -1,0 +1,15 @@
+[
+  {
+    "id": "com.beerus.localfilter",
+    "name": "Beerus Local Filter",
+    "description": "Beerus Local Filter is an Arabic Android app that blocks ad and tracking domains with on-device DNS filtering, without a CA certificate, HTTPS interception, or reading your traffic. A local VPN routes only DNS queries to the filter and blocks known domains using updatable StevenBlack, AdGuard DNS, OISD and HaGeZi lists, with optional Firebog lists. It offers Normal, Learning and Strict modes; Strict denies every domain by default until you allow it. A grouped local diagnostic log with repeat counters, search, block, exception and strict-allow actions helps you see exactly what was blocked. It can also use a local Pi-hole server on a Raspberry Pi. The modern dark Arabic interface keeps every section in its own screen with full appearance settings. Honest limits: DNS filtering cannot block YouTube ads or ads served from an app's own domain, and apps using their own encrypted DNS can bypass it.",
+    "icon": "https://raw.githubusercontent.com/adamalfrouh/beerus-local-filter/main/assets/icon.png",
+    "source": "https://github.com/adamalfrouh/beerus-local-filter",
+    "releaseKeyword": "beerus-local-filter",
+    "screenshots": [
+      "https://raw.githubusercontent.com/adamalfrouh/beerus-local-filter/main/assets/screenshots/1.png",
+      "https://raw.githubusercontent.com/adamalfrouh/beerus-local-filter/main/assets/screenshots/2.png",
+      "https://raw.githubusercontent.com/adamalfrouh/beerus-local-filter/main/assets/screenshots/3.png"
+    ]
+  }
+]

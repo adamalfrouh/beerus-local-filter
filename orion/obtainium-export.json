@@ -1,0 +1,21 @@
+{
+  "apps": [
+    {
+      "id": "com.beerus.localfilter",
+      "url": "https://github.com/adamalfrouh/beerus-local-filter",
+      "author": "adamalfrouh",
+      "name": "Beerus Local Filter",
+      "installedVersion": "5.0",
+      "latestVersion": "5.0",
+      "apkUrls": "[]",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"apkFilterRegEx\": \"beerus-local-filter.*\\\\.apk\", \"versionExtractionRegEx\": \"v?([0-9]+(?:\\\\.[0-9]+)+)\", \"includePrereleases\": false, \"fallbackToOlderReleases\": false, \"verifyLatestTag\": false, \"appName\": \"\\u0645\\u0635\\u0641\\u0627\\u0629 \\u0628\\u064a\\u0631\\u0648\\u0633 \\u0627\\u0644\\u0645\\u062d\\u0644\\u064a\\u0629\"}",
+      "categories": [
+        "Privacy",
+        "Ad Blocking"
+      ],
+      "pinned": false
+    }
+  ],
+  "settings": null
+}
